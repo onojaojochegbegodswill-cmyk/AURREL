@@ -15,11 +15,11 @@
   --gold: 0 0 20px rgba(201, 162, 39, 0.2);
 }
 @font-face {
-  font-family: 'comorrant';
+  font-family: "comorrant";
   src: url(./garmoundfonts/CormorantGaramond-Medium.ttf);
 }
 @font-face {
-  font-family: 'comorrantMed';
+  font-family: "comorrantMed";
   src: url(./garmoundfonts/CormorantGaramond-MediumItalic.ttf);
 }
 body {
@@ -27,46 +27,46 @@ body {
   overflow-x: hidden;
 }
 h1 {
-  font-family: comorrant ;
+  font-family: comorrant;
   font-weight: 900 !important;
 }
 h2 {
-  font-family: comorrant ;
+  font-family: comorrant;
   font-weight: 700 !important;
 }
 h3 {
-  font-family:  comorrant;
+  font-family: comorrant;
 }
 h4 {
-  font-family:  comorrant;
+  font-family: comorrant;
 }
 h5 {
-  font-family:  comorrant;
+  font-family: comorrant;
   font-weight: 700 !important;
 }
 a {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
   font-size: 20px !important;
 }
 p {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
   font-size: 25px;
   font-weight: 300;
 }
 button {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
   font-size: 17px !important;
   font-weight: 300 !important;
 }
 input {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
   font-size: 20px !important;
 }
 body {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
 }
 li {
-  font-family:  comorrantMed;
+  font-family: comorrantMed;
 }
 .nav-site {
   background: transparent;
@@ -125,10 +125,10 @@ nav a::after {
   width: 0;
   height: 3px;
   background: var(--primary-light);
-  transition: .25s ease;
+  transition: 0.25s ease;
 }
-a:hover::after{
-    width: 100%;
+a:hover::after {
+  width: 100%;
 }
 .hero {
   background: url(./perfimg/perfume-lifestyle.jpg);
@@ -136,7 +136,7 @@ a:hover::after{
   background-position: top center;
   background-repeat: no-repeat;
   width: 100%;
- height: 500px;
+  height: 500px;
 }
 .hero-content {
   width: 50%;
@@ -237,7 +237,7 @@ hr {
   background: var(--accent);
   transform: scale(1.05);
 }
-.navbar-toggler{
+.navbar-toggler {
   border-color: var(--accent);
 }
 .navbar-toggler-icon {
@@ -249,151 +249,143 @@ hr {
 ========================= */
 
 @media (max-width: 991px) {
-  .nav-site{
+  .nav-site {
     margin-bottom: 0;
   }
-    .hero-content {
-        width: 65%;
-    }
+  .hero-content {
+    width: 65%;
+  }
 
-    .hero h1 {
-        font-size: 2.5rem;
-    }
+  .hero h1 {
+    font-size: 2.5rem;
+  }
 
-    main {
-        width: 90% !important;
-        margin-left: auto !important;
-        margin-right: auto !important;
-    }
-
+  main {
+    width: 90% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
 }
-
 
 /* =========================
    MOBILE RESPONSIVENESS
 ========================= */
 
 @media (max-width: 576px) {
+  /* General typography */
 
-    /* General typography */
+  p {
+    font-size: 17px;
+    line-height: 1.6;
+  }
 
-    p {
-        font-size: 17px;
-        line-height: 1.6;
-    }
+  a {
+    font-size: 17px !important;
+  }
 
-    a {
-        font-size: 17px !important;
-    }
+  h1 {
+    font-size: 2rem;
+  }
 
-    h1 {
-        font-size: 2rem;
-    }
+  h2 {
+    font-size: 1.8rem;
+  }
 
-    h2 {
-        font-size: 1.8rem;
-    }
+  /* Navbar */
 
+  .nav-site {
+    margin-bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(15px);
+  }
 
-    /* Navbar */
+  .nav-site .navbar-collapse {
+    padding: 15px 0;
+  }
 
-    .nav-site {
-        margin-bottom: 0;
-        background: rgba(0, 0, 0, 0.9);
-        backdrop-filter: blur(15px);
-    }
+  .nav-site .navbar-nav {
+    gap: 8px !important;
+  }
 
-    .nav-site .navbar-collapse {
-        padding: 15px 0;
-    }
+  /* Hero */
 
-    .nav-site .navbar-nav {
-        gap: 8px !important;
-    }
+  .hero {
+    width: 100%;
+    min-height: 480px;
+    height: auto;
+    background-position: center;
+  }
 
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px !important;
+  }
 
-    /* Hero */
+  .hero h1 {
+    font-size: 2rem;
+  }
 
-    .hero {
-        min-height: 480px;
-        height: auto;
-        background-position: center;
-    }
+  .hero p {
+    font-size: 17px;
+  }
 
-    .hero-content {
-        width: 100%;
-        max-width: 100%;
-        padding: 20px !important;
-    }
+  /* About */
 
-    .hero h1 {
-        font-size: 2rem;
-    }
+  main {
+    width: 100% !important;
+    padding: 15px !important;
+    margin: 20px 0 !important;
+  }
 
-    .hero p {
-        font-size: 17px;
-    }
+  main h1 {
+    font-size: 1.8rem;
+  }
 
+  /* Product collection */
 
-    /* About */
+  .display {
+    padding: 0 8px;
+  }
 
-    main {
-        width: 100% !important;
-        padding: 15px !important;
-        margin: 20px 0 !important;
-    }
+  .row .card,
+  .card {
+    height: auto;
+  }
 
-    main h1 {
-        font-size: 1.8rem;
-    }
+  .row img {
+    height: 160px;
+  }
 
+  .card-body {
+    padding: 10px;
+  }
 
-    /* Product collection */
+  .card-body p {
+    font-size: 16px;
+  }
 
-    .display {
-        padding: 0 8px;
-    }
+  .card-body h5 {
+    font-size: 17px;
+  }
 
-    .row .card,
-    .card {
-        height: auto;
-    }
+  .card-body button {
+    font-size: 14px !important;
+    padding: 6px 8px;
+  }
 
-    .row img {
-        height: 160px;
-    }
+  /* Newsletter */
 
-    .card-body {
-        padding: 10px;
-    }
+  #news {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
 
-    .card-body p {
-        font-size: 16px;
-    }
+  #news p {
+    font-size: 16px;
+  }
 
-    .card-body h5 {
-        font-size: 17px;
-    }
-
-    .card-body button {
-        font-size: 14px !important;
-        padding: 6px 8px;
-    }
-
-
-    /* Newsletter */
-
-    #news {
-        padding-left: 12px;
-        padding-right: 12px;
-    }
-
-    #news p {
-        font-size: 16px;
-    }
-
-    #news input {
-        font-size: 16px !important;
-    }
-
+  #news input {
+    font-size: 16px !important;
+  }
 }
